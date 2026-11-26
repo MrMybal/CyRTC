@@ -1,0 +1,5 @@
+if(TARGET CyTransport::Loopback AND TARGET CyRTCAudio)
+    add_executable(cyrtc_loopback_audio loopback_audio.cpp)
+    target_link_libraries(cyrtc_loopback_audio PRIVATE CyRTC::Audio CyTransport::Loopback Threads::Threads)
+    cyrtc_set_warnings(cyrtc_loopback_audio)
+endif()

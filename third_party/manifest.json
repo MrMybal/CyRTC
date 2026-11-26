@@ -1,0 +1,30 @@
+{
+  "purpose": "Source archives used for local validation; no configure-time downloads or bundled implementations",
+  "retrieved_on": "2026-11-26",
+  "components": [
+    {
+      "name": "Opus", "version": "1.5.2", "license": "BSD-3-Clause",
+      "source": "https://codeload.github.com/xiph/opus/tar.gz/refs/tags/v1.5.2",
+      "sha256": "9480e329e989f70d69886ded470c7f8cfe6c0667cc4196d4837ac9e668fb7404",
+      "notices": ["licenses/opus.txt", "licenses/opus-patents.txt"]
+    },
+    {
+      "name": "SpeexDSP", "version": "1.2.1", "license": "BSD-3-Clause",
+      "source": "https://codeload.github.com/xiph/speexdsp/tar.gz/refs/tags/SpeexDSP-1.2.1",
+      "sha256": "d17ca363654556a4ff1d02cc13d9eb1fc5a8642c90b40bd54ce266c3807b91a7",
+      "notices": ["licenses/speexdsp.txt"]
+    },
+    {
+      "name": "OpenH264", "version": "2.6.0", "license": "BSD-2-Clause",
+      "source": "https://codeload.github.com/cisco/openh264/tar.gz/refs/tags/v2.6.0",
+      "sha256": "558544ad358283a7ab2930d69a9ceddf913f4a51ee9bf1bfb9e377322af81a69",
+      "notices": ["licenses/openh264.txt"]
+    },
+    {
+      "name": "libyuv", "version": "1985", "license": "BSD-3-Clause",
+      "source": "https://chromium.googlesource.com/libyuv/libyuv/+archive/refs/heads/main.tar.gz",
+      "sha256": "38d09f406666e1e88a04a1fefd1d0ca64bb37e4293f1eaa9cef802f13fe48f4a",
+      "notices": ["licenses/libyuv.txt", "licenses/libyuv-PATENTS.txt"]
+    }
+  ]
+}

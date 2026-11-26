@@ -1,0 +1,47 @@
+@PACKAGE_INIT@
+
+# CyRTC is installed as static libraries: every library its modules were built against has to be
+# found again here. The Find modules CyRTC used are installed next to this file.
+include(CMakeFindDependencyMacro)
+list(PREPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_LIST_DIR}")
+
+find_dependency(Threads)
+find_dependency(CyTransport 0.1 CONFIG)
+
+if(@CYRTC_PACKAGE_AUDIO@)
+    find_dependency(CyDSP CONFIG)
+    if(@CYRTC_PACKAGE_CYAUDIOCORE@)
+        find_dependency(CyAudioCore 0.2 CONFIG COMPONENTS Core Devices)
+    endif()
+    if(@CYRTC_PACKAGE_OPUS@)
+        find_dependency(Opus)
+    endif()
+    if(@CYRTC_PACKAGE_SPEEXDSP@)
+        find_dependency(SpeexDSP)
+    endif()
+endif()
+
+if(@CYRTC_PACKAGE_VIDEO@)
+    if(@CYRTC_PACKAGE_LIBYUV@)
+        find_dependency(Libyuv)
+    endif()
+    if(@CYRTC_PACKAGE_OPENH264@)
+        find_dependency(OpenH264)
+    endif()
+    if(@CYRTC_PACKAGE_PIPEWIRE@)
+        find_dependency(PkgConfig)
+        pkg_check_modules(CYRTC_PIPEWIRE REQUIRED IMPORTED_TARGET libpipewire-0.3)
+    endif()
+endif()
+
+list(REMOVE_AT CMAKE_MODULE_PATH 0)
+
+# CyRTC::Core is always there; CyRTC::Audio and CyRTC::Video when they were built. Request them with
+# COMPONENTS to make them mandatory. CyRTC::CyRTC links every module of the package.
+include("${CMAKE_CURRENT_LIST_DIR}/CyRTCTargets.cmake")
+
+set(CyRTC_Core_FOUND TRUE)
+set(CyRTC_Audio_FOUND @CYRTC_PACKAGE_AUDIO@)
+set(CyRTC_Video_FOUND @CYRTC_PACKAGE_VIDEO@)
+
+check_required_components(CyRTC)

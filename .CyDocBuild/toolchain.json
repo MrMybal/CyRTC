@@ -1,0 +1,314 @@
+{
+  "name": "CyDoc",
+  "version": "0.1.0",
+  "repository": "https://github.com/MrMybal/CyDoc",
+  "revision": "93f64486d61dae27a94ae1e5a05a20f6edd99914",
+  "license": "MIT",
+  "buildDependencies": {
+    "marked": "17.0.6",
+    "prismjs": "1.30.0",
+    "esbuild": "0.25.12"
+  },
+  "files": {
+    "dist/icons.js": {
+      "sha256": "9395e2eddd2b57ef6f5152b578680873903bdb554573f975319700d71a020b7c"
+    },
+    "dist/index.js": {
+      "sha256": "da3f372f884a2e9bbbdd851e3c23f689658340c694294fc18f15077faf7c3f0e"
+    },
+    "dist/modules/gallery.js": {
+      "sha256": "504592178d205d544590f7e50e3c1982aaad56a8d95ee30761f5c2bc5e65e41d"
+    },
+    "dist/modules/gif-decode.js": {
+      "sha256": "8c01c00f5cfeb93a5cfcced0097d28c9221725b1a456916ec8a59a1dc8aa1eb7"
+    },
+    "dist/modules/gif.js": {
+      "sha256": "d3119f3a2226bf38ba6b773d3e14506e40ccd4cb9e856f1bee181b77e0285ce3"
+    },
+    "dist/modules/graph.js": {
+      "sha256": "9cdbeaeea2d894af0a88647af99bbd1d475f7c2af8e3afbb7ecc5c0f35ff60be"
+    },
+    "dist/modules/image.js": {
+      "sha256": "c91498797feab38ec410aee55d1e0b75719c45cb1e6eb85e551022a6a5f8a42a"
+    },
+    "dist/modules/mesh-assets.js": {
+      "sha256": "43305943312e8069587e9ba69f0b0b14e74b19eb26b0b319cdcbeb8df972470f"
+    },
+    "dist/modules/mesh.js": {
+      "sha256": "677e695b1124359dff848c16c2a7923f16306e1150138e3ebb238aa031230763"
+    },
+    "dist/modules/shared.js": {
+      "sha256": "c0835a96e154565d181f7db323130ec8df4df82e3e0e7face2f1fdc07908a461"
+    },
+    "dist/modules/video.js": {
+      "sha256": "f89a47d77609797adc6e3367b2ea76f71b32f5012c8959961a6b24daf96fa357"
+    },
+    "dist/navigation.js": {
+      "sha256": "1d131296c2f890b30eed98c83a15f3d26a2b475cb9386c6b9ddf06506192075c"
+    },
+    "dist/reader-tools.js": {
+      "sha256": "111a8985f787b0873cc858efdd401e06a84caf4d56338b3b1807a3e568d9c18e"
+    },
+    "dist/reading-view.js": {
+      "sha256": "2b03596dbb57dc26678878a5dfbf0b3cc9105d0a6f9d8339a02fecef857c9427"
+    },
+    "dist/site/DocData/data.js": {
+      "sha256": "6cec80c19fb34aecad5fc1c01144d35751835cff9734505b02fe0725d7ffbe84"
+    },
+    "dist/site/DocData/media-gallery.js": {
+      "sha256": "1bfb987b48e2336f43360c7ebdd55cef104ee01d7bab8bf5a46ca9dd45f48b81"
+    },
+    "dist/site/DocData/media-gif-data-04fe148412258616.js": {
+      "sha256": "699caa01e07afb8f4c8653275029fd60c82d77482c7e9713bbb9ae36ad85442b"
+    },
+    "dist/site/DocData/media-gif-data-c9bdb7187246e3aa.js": {
+      "sha256": "1ef72185770f0c8153f1bdd75e6b83eeee13c16430b587b385d6c2275df948dd"
+    },
+    "dist/site/DocData/media-gif.js": {
+      "sha256": "b6dc764a5834b6af52cc6513587ca6261397e386fb30157de4ee445991f05959"
+    },
+    "dist/site/DocData/media-graph.js": {
+      "sha256": "b93e46bf90fadf7324113aff272d9cdc16fd5e739a0ad2e9473f07287f43be7a"
+    },
+    "dist/site/DocData/media-image.js": {
+      "sha256": "8fe9b87530cf5e6ab575f1e58283bfb1d68049a3cb7343e8cd4d7273851b22d4"
+    },
+    "dist/site/DocData/media-mesh-data-3cf7553c331d05e6.js": {
+      "sha256": "b8c07f554415a8d61fa0cf652d88a20397b8ede93a5a32f211e10d100e81556d"
+    },
+    "dist/site/DocData/media-mesh-data-82e6e59e40366775.js": {
+      "sha256": "7c3b3eff6e3a75cd6e3690249c0293f9b1b24f7f5dc183ef79ec0fb41b225e9e"
+    },
+    "dist/site/DocData/media-mesh.js": {
+      "sha256": "2f853315ce0f87f37bf32f6c017ee23435610b202eb507b70ee61db94eceeea5"
+    },
+    "dist/site/DocData/media-video.js": {
+      "sha256": "ec5a72accc7fc76b9e515cab41ef10c0eb5f15a9d6ca7c7b17f13307c5301544"
+    },
+    "dist/site/DocData/versions/v1/DocData/data.js": {
+      "sha256": "36b9e9e94b3f94d246380bd712fbcc980c53452851413e3d3564582546f73f67"
+    },
+    "dist/site/DocData/versions/v1/DocData/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "dist/site/DocData/versions/v1/DocData/viewer.js": {
+      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+    },
+    "dist/site/DocData/versions/v1/Documentation.html": {
+      "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
+    },
+    "dist/site/DocData/versions/v1/index.html": {
+      "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
+    },
+    "dist/site/DocData/versions/v2/DocData/data.js": {
+      "sha256": "67d23381577e9e5ff1c54682d8b9bdc1b9f29fbf899b48e1487a630fed14af69"
+    },
+    "dist/site/DocData/versions/v2/DocData/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "dist/site/DocData/versions/v2/DocData/viewer.js": {
+      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+    },
+    "dist/site/DocData/versions/v2/Documentation.html": {
+      "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
+    },
+    "dist/site/DocData/versions/v2/index.html": {
+      "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
+    },
+    "dist/site/DocData/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "dist/site/DocData/viewer.js": {
+      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+    },
+    "dist/site/Documentation.html": {
+      "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
+    },
+    "dist/site/index.html": {
+      "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
+    },
+    "dist/site/versions/v1/index.html": {
+      "sha256": "29517fcb2e179154e5afec520dad171675ccd6e8e8c2d56bb6e2787206fafa2f"
+    },
+    "dist/site/versions/v2/index.html": {
+      "sha256": "cac3e20099b597b1dbf0405a68a71e23adcfaca82f540cb8d64769f61bfeb879"
+    },
+    "dist/themes.js": {
+      "sha256": "e8d28cd05fe3b08fbad542f77e818d625e45852171ba87a362e77ea5c97f8f96"
+    },
+    "dist/tooltips.js": {
+      "sha256": "8162b5249a4fdf7dd5f731328a732e4adc2441db2a33611a7bee8c17dc4bab71"
+    },
+    "dist/types.js": {
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    "dist/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "dist/viewer.js": {
+      "sha256": "f0771885178b5ad7556bb4ca000ede871441af34072fdeb7278f6f77635bda98"
+    },
+    "dist/website/assets/site.92ec19f3b187.css": {
+      "sha256": "92ec19f3b18745b6c684b8c7243f13e75b76b56c353ddc3ad3a11bf4eda5e611"
+    },
+    "dist/website/assets/site.d7d0470587fe.js": {
+      "sha256": "d7d0470587fe6f788adac425fcabd9be06804603c028e0c8c42e7f9e94b19230"
+    },
+    "dist/website/index.html": {
+      "sha256": "877b75ce6c87d238a4e81c889d58a03d0701181de50d564f90b75e6aac9ad3e7"
+    },
+    "dist/website/manual/DocData/data.js": {
+      "sha256": "6cec80c19fb34aecad5fc1c01144d35751835cff9734505b02fe0725d7ffbe84"
+    },
+    "dist/website/manual/DocData/media-gallery.js": {
+      "sha256": "1bfb987b48e2336f43360c7ebdd55cef104ee01d7bab8bf5a46ca9dd45f48b81"
+    },
+    "dist/website/manual/DocData/media-gif-data-04fe148412258616.js": {
+      "sha256": "699caa01e07afb8f4c8653275029fd60c82d77482c7e9713bbb9ae36ad85442b"
+    },
+    "dist/website/manual/DocData/media-gif-data-c9bdb7187246e3aa.js": {
+      "sha256": "1ef72185770f0c8153f1bdd75e6b83eeee13c16430b587b385d6c2275df948dd"
+    },
+    "dist/website/manual/DocData/media-gif.js": {
+      "sha256": "b6dc764a5834b6af52cc6513587ca6261397e386fb30157de4ee445991f05959"
+    },
+    "dist/website/manual/DocData/media-graph.js": {
+      "sha256": "b93e46bf90fadf7324113aff272d9cdc16fd5e739a0ad2e9473f07287f43be7a"
+    },
+    "dist/website/manual/DocData/media-image.js": {
+      "sha256": "8fe9b87530cf5e6ab575f1e58283bfb1d68049a3cb7343e8cd4d7273851b22d4"
+    },
+    "dist/website/manual/DocData/media-mesh-data-3cf7553c331d05e6.js": {
+      "sha256": "b8c07f554415a8d61fa0cf652d88a20397b8ede93a5a32f211e10d100e81556d"
+    },
+    "dist/website/manual/DocData/media-mesh-data-82e6e59e40366775.js": {
+      "sha256": "7c3b3eff6e3a75cd6e3690249c0293f9b1b24f7f5dc183ef79ec0fb41b225e9e"
+    },
+    "dist/website/manual/DocData/media-mesh.js": {
+      "sha256": "2f853315ce0f87f37bf32f6c017ee23435610b202eb507b70ee61db94eceeea5"
+    },
+    "dist/website/manual/DocData/media-video.js": {
+      "sha256": "ec5a72accc7fc76b9e515cab41ef10c0eb5f15a9d6ca7c7b17f13307c5301544"
+    },
+    "dist/website/manual/DocData/versions/v1/DocData/data.js": {
+      "sha256": "36b9e9e94b3f94d246380bd712fbcc980c53452851413e3d3564582546f73f67"
+    },
+    "dist/website/manual/DocData/versions/v1/DocData/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "dist/website/manual/DocData/versions/v1/DocData/viewer.js": {
+      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+    },
+    "dist/website/manual/DocData/versions/v1/Documentation.html": {
+      "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
+    },
+    "dist/website/manual/DocData/versions/v1/index.html": {
+      "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
+    },
+    "dist/website/manual/DocData/versions/v2/DocData/data.js": {
+      "sha256": "67d23381577e9e5ff1c54682d8b9bdc1b9f29fbf899b48e1487a630fed14af69"
+    },
+    "dist/website/manual/DocData/versions/v2/DocData/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "dist/website/manual/DocData/versions/v2/DocData/viewer.js": {
+      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+    },
+    "dist/website/manual/DocData/versions/v2/Documentation.html": {
+      "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
+    },
+    "dist/website/manual/DocData/versions/v2/index.html": {
+      "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
+    },
+    "dist/website/manual/DocData/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "dist/website/manual/DocData/viewer.js": {
+      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+    },
+    "dist/website/manual/Documentation.html": {
+      "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
+    },
+    "dist/website/manual/index.html": {
+      "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
+    },
+    "dist/website/manual/versions/v1/index.html": {
+      "sha256": "29517fcb2e179154e5afec520dad171675ccd6e8e8c2d56bb6e2787206fafa2f"
+    },
+    "dist/website/manual/versions/v2/index.html": {
+      "sha256": "cac3e20099b597b1dbf0405a68a71e23adcfaca82f540cb8d64769f61bfeb879"
+    },
+    "LICENSE": {
+      "sha256": "60aaa0ed2087332acbaee219c088240f5ddda7e7fe393ad5c162b8c617e62bf0"
+    },
+    "package-lock.json": {
+      "sha256": "dbebde83bdb52207b6460988410a57ac6e2ae48061604575aac8788ba6658e68"
+    },
+    "src/viewer.css": {
+      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+    },
+    "tools/api-import.mjs": {
+      "sha256": "4ad993421850aed6efa6d34a3f790a8717ee1a704d789b6533d8d3b6407f118b"
+    },
+    "tools/blueprint.mjs": {
+      "sha256": "cc05f484205b5d92d8a4b01a65206a9c5b47f7efd3719e4a7476a034f26038e3"
+    },
+    "tools/build.mjs": {
+      "sha256": "53efe7839ed3c444e15bf3d96a620749eeb6b65dd2e38ed035b94f4ccbfe8326"
+    },
+    "tools/cli.mjs": {
+      "sha256": "6db166a35bb1558eaf7207e536bb173d59ec3eb2f48b162b83fbc93f37213146"
+    },
+    "tools/compiler.mjs": {
+      "sha256": "f40e320cbb977dca5bebe0cc67d45ba5bcfd961f519ae6323e7a25dc6786a051"
+    },
+    "tools/content.mjs": {
+      "sha256": "f0adafc53fd7b0d5d4939b7048db709a0a78776ec2ed6d617601cfab024e3fc0"
+    },
+    "tools/create-demo-meshes.mjs": {
+      "sha256": "08d2375ed7483eb56e5ecdba14f98f68e47ba40dd4c62ffaf0723b660dbad104"
+    },
+    "tools/dev.mjs": {
+      "sha256": "97cfde511d6150e63533ad60993e2eee13ab3997aba38dee8543f8f22c15358a"
+    },
+    "tools/diagrams.mjs": {
+      "sha256": "8e7c95367fd5a6bf60f86ed7d1a66460601cf91feb7955d58be0218da7000aac"
+    },
+    "tools/doc-ai.mjs": {
+      "sha256": "037fa9ad3993ca4c1b562783b3aa354ea3722293181d11f61afe313098dfa201"
+    },
+    "tools/export-layout.mjs": {
+      "sha256": "510fea76624b0cd6a73ec9ee6875c12c8639a4d6cf60ec430660890c5a741304"
+    },
+    "tools/extract.mjs": {
+      "sha256": "634b6a96a4ff1e156dbc3efada64dfcb5e5ab2c7af0e759c64513491832b002e"
+    },
+    "tools/pack-mesh.mjs": {
+      "sha256": "42c28429e22ee544f5fb99a6f9404f30d838a099db60626e008a32edc2f3b396"
+    },
+    "tools/reports.mjs": {
+      "sha256": "2b682a110eda2c7d3fe938cdc7d4f34ed9c8fc70bf74ee99387b9dfa24130c13"
+    },
+    "tools/size.mjs": {
+      "sha256": "ff8140ed1d7848ac18af441f566e512139d5772228c8ad1f9c789408be63ce8e"
+    },
+    "tools/source-index.mjs": {
+      "sha256": "4a12f4d234fd55a43113ba729bacfb360b3c2bc28764dae00c97600a8bed08ba"
+    },
+    "web/boot.mjs": {
+      "sha256": "94cf325544463286bb67f6e5c0211f6499f53713ae8e32449098144b9b7f528f"
+    },
+    "web/index.html": {
+      "sha256": "c9745da20533731039bad28a1a43f28326a1e3b73a7c4c6bb562c47c33299dbc"
+    },
+    "web/overview.mjs": {
+      "sha256": "969b4dd64b6c840c6d25929dff84baf18a7a8959c8179020ed81132a4588acd9"
+    },
+    "web/reader.html": {
+      "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
+    },
+    "assets/favicon.svg": {
+      "sha256": "122d503c67ed1a6bf40419ea5b15369f5052be561aed7f7c5b98cb5fc693927a"
+    }
+  }
+}

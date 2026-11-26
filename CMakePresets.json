@@ -1,0 +1,55 @@
+{
+  "version": 5,
+  "cmakeMinimumRequired": { "major": 3, "minor": 24, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CYRTC_BUILD_TESTS": "ON",
+        "CYRTC_BUILD_EXAMPLES": "ON",
+        "CYRTC_WARNINGS_AS_ERRORS": "ON"
+      }
+    },
+    { "name": "release", "inherits": "base", "displayName": "Release with available codecs" },
+    {
+      "name": "core",
+      "inherits": "base",
+      "displayName": "Core and Loopback tests only",
+      "cacheVariables": { "CYRTC_BUILD_AUDIO": "OFF", "CYRTC_BUILD_VIDEO": "OFF" }
+    },
+    {
+      "name": "portable",
+      "inherits": "base",
+      "displayName": "All pipelines without third-party codecs or devices",
+      "cacheVariables": {
+        "CYRTC_WITH_CYAUDIOCORE": "OFF", "CYRTC_BUILD_CAPTURE": "OFF",
+        "CYRTC_WITH_OPUS": "OFF", "CYRTC_WITH_SPEEXDSP": "OFF",
+        "CYRTC_WITH_LIBYUV": "OFF", "CYRTC_WITH_OPENH264": "OFF", "CYRTC_WITH_PIPEWIRE": "OFF"
+      }
+    },
+    {
+      "name": "production",
+      "inherits": "base",
+      "displayName": "Require Opus, SpeexDSP, libyuv and OpenH264",
+      "cacheVariables": {
+        "CYRTC_WITH_OPUS": "ON", "CYRTC_WITH_SPEEXDSP": "ON",
+        "CYRTC_WITH_LIBYUV": "ON", "CYRTC_WITH_OPENH264": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "release", "configurePreset": "release", "configuration": "Release" },
+    { "name": "core", "configurePreset": "core", "configuration": "Release" },
+    { "name": "portable", "configurePreset": "portable", "configuration": "Release" },
+    { "name": "production", "configurePreset": "production", "configuration": "Release" }
+  ],
+  "testPresets": [
+    { "name": "release", "configurePreset": "release", "configuration": "Release", "output": { "outputOnFailure": true } },
+    { "name": "core", "configurePreset": "core", "configuration": "Release", "output": { "outputOnFailure": true } },
+    { "name": "portable", "configurePreset": "portable", "configuration": "Release", "output": { "outputOnFailure": true } },
+    { "name": "production", "configurePreset": "production", "configuration": "Release", "output": { "outputOnFailure": true } }
+  ]
+}
