@@ -68,6 +68,8 @@ Cette compilation portable désactive les codecs externes, les périphériques e
 
 Consultez le [guide de compilation](Documentation/Documentation.html#/fr/getting-started), les [plateformes](Documentation/Documentation.html#/fr/platforms) et l'[intégration des appels](Documentation/Documentation.html#/fr/sessions). Après téléchargement du dépôt, ouvrez directement `Documentation/Documentation.html` pour lire le manuel hors ligne complet. GitHub affiche les sources HTML sans exécuter le lecteur.
 
+Pour un premier appel fonctionnel, suivez le [tutoriel audio synthétique](Documentation/Documentation.html#/fr/quickstart/goal), puis les guides d'intégration audio/vidéo. Le [guide de dépannage](Documentation/Documentation.html#/fr/troubleshooting/first-checks) associe à chaque symptôme des vérifications, une correction et un résultat attendu. Le manuel propose des parcours guidés, une recherche par section, des schémas d'architecture et un graphe explorable du cycle de vie d'un appel.
+
 ---
 
 ## Licence
@@ -84,13 +86,15 @@ Le code original de CyRTC utilise la [licence MIT](LICENSE). Les dépendances co
 | [libyuv](https://chromium.googlesource.com/libyuv/libyuv/) | [BSD-3-Clause](third_party/licenses/libyuv.txt) | Conversion/redimensionnement optionnels ; concession de brevets incluse |
 | [OpenH264](https://github.com/cisco/openh264) | [BSD-2-Clause](third_party/licenses/openh264.txt) | Codec vidéo optionnel ; droit d’auteur et couverture des brevets H.264 sont distincts |
 | [PipeWire](https://pipewire.org/) | [MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/LICENSE) | Capture Linux optionnelle ; conserver les notices du paquet installé |
-| [CyDoc](https://github.com/MrMybal/CyDoc) | [MIT](Documentation/DocData/CyDoc.LICENSE.txt) | Lecteur de documentation hors ligne ; notices intégrées dans `Documentation/DocData/` |
+| [CyDoc 0.2.0](https://github.com/MrMybal/CyDoc) | [MIT](Documentation/DocData/CyDoc.LICENSE.txt) | Lecteur de documentation hors ligne, module de graphe inclus ; notices intégrées dans `Documentation/DocData/` |
 
 Consultez la [provenance des dépendances et les notices complètes](third_party/README.md). Les SDK des systèmes sont des prérequis externes. Ce tableau indexe les licences sans remplacer les notices de distribution.
 
 ## Références et liens
 
 - [Manuel hors ligne](Documentation/Documentation.html#/fr/overview)
+- [Premier appel audio](Documentation/Documentation.html#/fr/quickstart/goal)
+- [Dépannage](Documentation/Documentation.html#/fr/troubleshooting/first-checks)
 - [Notes de version](VERSION.fr.md)
 - [Exemple audio sans interface](examples/loopback_audio.cpp)
 - [Suivi des problèmes](https://github.com/MrMybal/CyRTC/issues)

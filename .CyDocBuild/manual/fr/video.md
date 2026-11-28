@@ -5,7 +5,10 @@ description: Fournir des images, choisir les sources de capture et utiliser les 
 section: Manuel
 parent: sessions
 order: 4
-sourceRevision: 1
+previous: audio#clock
+next: platforms#capture
+kind: guide
+sourceRevision: 2
 ---
 
 ## Configurer le pipeline {#configure}

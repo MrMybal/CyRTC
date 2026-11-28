@@ -5,7 +5,10 @@ description: Fournir l'audio de l'hôte, choisir les codecs et régler l'annulat
 section: Manuel
 parent: sessions
 order: 3
-sourceRevision: 1
+previous: sessions#negotiate
+next: video#configure
+kind: guide
+sourceRevision: 2
 ---
 
 ## Configurer le pipeline {#configure}
@@ -19,6 +22,10 @@ Définissez `AudioPipelineConfig::useDevices=false` lorsque l'hôte gère l'audi
 Travaillez à 48 kHz et appelez `processAudio(capture, render)` depuis un seul thread de rappel audio, avec des vues planaires `cydsp::AudioBlock`. Des tailles de rappel quelconques sont acceptées. Le pipeline moyenne les canaux de capture en mono et ajoute l'audio mono reçu à chaque canal de sortie de l'hôte. Effacez ou remplissez le tampon de restitution de l'hôte avant l'appel : la référence d'écho inclut cette sortie réellement sommée.
 
 Le rappel utilise des blocs préalloués et des files SPSC. Il n'appelle ni codec, ni réseau, ni rappel applicatif. Le thread de traitement applique l'annulation d'écho sur des blocs de 480 échantillons/10 ms et encode deux blocs par trame réseau mono de 20 ms. N'appelez pas `processAudio` simultanément depuis plusieurs producteurs. En surcharge, des blocs de capture sont abandonnés ; en manque de restitution, la contribution distante est silencieuse. Surveillez `captureBlocksDropped` et `renderUnderruns` dans `stats()`.
+
+```diagram
+{"type":"flow","title":"Garder les traitements hors du rappel audio","description":"La ligne supérieure transmet les blocs du microphone au thread de traitement. La ligne inférieure ramène l'audio distant décodé à la sortie de l'hôte. Les files SPSC séparent le rappel des codecs et du réseau.","nodes":[{"id":"capture","label":"Rappel hôte : capture + référence de restitution","x":20,"y":20},{"id":"capture-queue","label":"File SPSC de capture","x":340,"y":20},{"id":"send","label":"Thread : annulation d'écho + encodage + envoi","x":660,"y":20},{"id":"decode","label":"Thread : réception + décodage + mixage","x":660,"y":180},{"id":"render-queue","label":"File SPSC de restitution","x":340,"y":180},{"id":"render","label":"Rappel hôte : ajout de l'audio distant","x":20,"y":180}],"edges":[{"from":"capture","to":"capture-queue","label":"10 ms"},{"from":"capture-queue","to":"send"},{"from":"decode","to":"render-queue"},{"from":"render-queue","to":"render"}]}
+```
 
 ## Annulation d'écho et codecs {#echo}
 

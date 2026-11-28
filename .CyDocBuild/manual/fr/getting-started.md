@@ -5,7 +5,10 @@ description: Choisir les dépendances, compiler la bibliothèque et lier un cons
 section: Manuel
 parent: overview
 order: 1
-sourceRevision: 1
+previous: overview#integration
+next: quickstart#goal
+kind: guide
+sourceRevision: 2
 ---
 
 ## Prérequis {#requirements}

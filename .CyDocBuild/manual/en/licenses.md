@@ -5,7 +5,10 @@ description: Understand the library license and optional dependency notices.
 section: Manual
 parent: overview
 order: 7
-revision: 1
+previous: reference#api
+next:
+kind: guide
+revision: 2
 ---
 
 ## Components and terms {#components}
@@ -20,7 +23,7 @@ CyRTC's original code is MIT-licensed. Preserve its copyright and permission not
 | libyuv | BSD-3-Clause and patent grant | Optional conversion/scaling |
 | OpenH264 | BSD-2-Clause | Optional video codec; copyright terms and H.264 patent coverage are separate |
 | PipeWire | MIT | Optional Linux capture; use the exact installed package's notices |
-| CyDoc | MIT, with bundled dependency notices | Offline documentation reader only |
+| CyDoc 0.2.0 | MIT, with bundled dependency notices | Offline documentation reader and graph module only |
 
 The source repository contains full codec texts under `third_party/licenses/` and a provenance index in `third_party/README.md`. Generated reader notices are under `Documentation/DocData/`. CyAudioCore Core/Devices may carry permissive private dependencies; keep the notices distributed by that package. OS SDKs are external platform requirements.
 

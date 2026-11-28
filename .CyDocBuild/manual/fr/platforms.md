@@ -5,7 +5,10 @@ description: Configurer les chaînes natives et gérer les autorisations et ress
 section: Manuel
 parent: getting-started
 order: 5
-sourceRevision: 1
+previous: video#configure
+next: troubleshooting#first-checks
+kind: guide
+sourceRevision: 2
 ---
 
 ## Chaînes de compilation natives {#toolchains}

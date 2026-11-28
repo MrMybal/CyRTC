@@ -1,11 +1,14 @@
 ---
 id: reference
-title: API and troubleshooting
-description: Find public headers and interpret common integration failures.
+title: Public API and wire contracts
+description: Find public entry points, timing contracts and links to symptom-based help.
 section: Manual
 parent: overview
 order: 6
-revision: 1
+previous: troubleshooting#first-checks
+next: licenses#components
+kind: api
+revision: 2
 ---
 
 ## Public API entry points {#api}
@@ -26,17 +29,19 @@ Creation returns `Result<std::shared_ptr<...>>`; lifecycle and submission method
 
 ## Diagnose a call {#diagnose}
 
+Use the [troubleshooting guide](doc:troubleshooting#first-checks) for checks, remedies and expected results. This index keeps the common symptoms close to the API reference.
+
 | Symptom | Check |
 | --- | --- |
-| Negotiation fails | Registered protocol handler, connected peer, handlers attached before start, at least one common codec |
-| Audio is silent | 48 kHz host callback, pipeline started, mute state, decoded counters, output buffer setup and render underruns |
-| Echo remains | Actual summed render reference, hardware delay/tail settings, SpeexDSP availability, acoustic path |
-| No video codec | OpenH264 linked or a compatible custom codec configured on both endpoints |
-| Video freezes after loss | Dropped-frame/key-frame counters, reliable signalling health, bitrate target and transport datagram capacity |
-| Capture unsupported or denied | Native capture enabled, runtime availability, host permissions/portal descriptor, source error |
-| Callback pixels become invalid | Borrowed frame copied/uploaded before returning; no view retained beyond the callback |
-| Stop hangs | Stop/destruction called from an external control thread, host audio callback already stopped |
-| Installed target fails to link | Matching ABI/build runtime and all dependency install prefixes/notices available |
+| [Negotiation fails](doc:troubleshooting#negotiation) | Registered protocol handler, connected peer, handlers attached before start, at least one common codec |
+| [Audio is silent](doc:troubleshooting#silent-audio) | 48 kHz host callback, pipeline started, mute state, decoded counters, output buffer setup and render underruns |
+| [Echo remains](doc:troubleshooting#echo-dropouts) | Actual summed render reference, hardware delay/tail settings, SpeexDSP availability, acoustic path |
+| [No video codec](doc:troubleshooting#video) | OpenH264 linked or a compatible custom codec configured on both endpoints |
+| [Video freezes after loss](doc:troubleshooting#video) | Dropped-frame/key-frame counters, reliable signalling health, bitrate target and transport datagram capacity |
+| [Capture unsupported or denied](doc:troubleshooting#capture) | Native capture enabled, runtime availability, host permissions/portal descriptor, source error |
+| [Callback pixels become invalid](doc:troubleshooting#video) | Borrowed frame copied/uploaded before returning; no view retained beyond the callback |
+| [Stop hangs](doc:troubleshooting#shutdown) | Stop/destruction called from an external control thread, host audio callback already stopped |
+| [Installed target fails to link](doc:troubleshooting#build-link) | Matching ABI/build runtime and all dependency install prefixes/notices available |
 
 ## Timing and packet contracts {#wire}
 

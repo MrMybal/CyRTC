@@ -1,5 +1,7 @@
 # Architecture and contracts
 
+For a guided introduction, use the [manual overview](../Documentation/Documentation.html#/en/overview/integration), the [call lifecycle graph](../Documentation/Documentation.html#/en/sessions/lifecycle-map?media=call-lifecycle) and the [audio callback diagram](../Documentation/Documentation.html#/en/audio/callback). This page retains the detailed developer contracts.
+
 CyRTC has no UI, transport security implementation or hidden network backend. The host passes an authenticated, connected `cytransport::IPeerSession`. Session and media operations return `cyrtc::Status`/`Result<T>`; callbacks should not throw and must return promptly.
 
 ## Modules

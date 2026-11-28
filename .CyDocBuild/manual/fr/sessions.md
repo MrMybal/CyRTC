@@ -5,7 +5,10 @@ description: Négocier les médias, conserver les objets et gérer les états sa
 section: Manuel
 parent: overview
 order: 2
-sourceRevision: 1
+previous: quickstart#run
+next: audio#configure
+kind: guide
+sourceRevision: 2
 ---
 
 ## Négocier les médias {#negotiate}
@@ -42,3 +45,11 @@ Sérialisez démarrage, arrêt, destruction et remplacement de capture sur un th
 `AudioPipeline::setMuted` contrôle la transmission du microphone local. `RtcSession::setLocalMediaState` informe l'application distante de l'état du microphone et de la caméra ; cette information n'arrête pas elle-même la capture. Écoutez `onRemoteMediaState` pour actualiser l'interface distante.
 
 Utilisez `RtcSession::stats()` pour les pertes, paquets malformés, images abandonnées, débit vidéo cible et métriques du lien. Les médias ne sont pas retransmis. L'audio utilise un tampon de gigue et la compensation des pertes/PLC ou FEC selon le codec ; la vidéo demande des images clés après rupture de sa chaîne de références. La fragmentation suit la capacité actuelle des datagrammes du pair. Consultez le [diagnostic](doc:reference#diagnose).
+
+## Explorer le parcours normal d'un appel {#lifecycle-map}
+
+Sélectionnez un nœud pour voir son rôle et ouvrir le guide correspondant. Le graphe démarre en mode lecture afin que le défilement continue de déplacer la page. Utilisez **Explorer le graphe** pour déplacer/zoomer, ou **Vue textuelle : nœuds et connexions** pour lire et filtrer les mêmes relations. Il s'agit du parcours normal ; une erreur peut fermer une session avant l'état `Connected`.
+
+```graph
+{"id":"call-lifecycle","title":"Du pair connecté à l'appel fermé","nodes":[{"id":"peer","title":"Pair connecté","description":"Fournir un pair CyTransport authentifié. Le répondant a enregistré kProtocolId avant l'écoute.","x":0,"y":0,"outputs":[{"id":"next","label":"Suite","type":"exec"}],"link":"doc:sessions#negotiate"},{"id":"session","title":"Créer l'offre / réponse","description":"Vérifier le résultat de création et conserver la session RTC.","x":290,"y":0,"inputs":[{"id":"in","label":"Entrée","type":"exec"}],"outputs":[{"id":"next","label":"Suite","type":"exec"}],"link":"doc:sessions#negotiate"},{"id":"attach","title":"Attacher les gestionnaires","description":"Conserver les pipelines audio/vidéo et les attacher avant de lancer la négociation.","x":580,"y":0,"inputs":[{"id":"in","label":"Entrée","type":"exec"}],"outputs":[{"id":"next","label":"Suite","type":"exec"}],"link":"doc:audio#configure"},{"id":"start","title":"Démarrer threads et session","description":"Vérifier les démarrages. La session passe de New à Negotiating.","x":580,"y":210,"inputs":[{"id":"in","label":"Entrée","type":"exec"}],"outputs":[{"id":"next","label":"Suite","type":"exec"}],"link":"doc:sessions#negotiate"},{"id":"connected","title":"Connected","description":"Des médias compatibles ont été négociés. Fournir l'audio/les images de l'hôte et suivre les compteurs.","x":290,"y":210,"inputs":[{"id":"in","label":"Entrée","type":"exec"}],"outputs":[{"id":"next","label":"Suite","type":"exec"}],"link":"doc:audio#callback"},{"id":"closed","title":"Fermer, puis arrêter","description":"Arrêter les rappels hôtes et libérer la capture dans l'ordre de la plateforme ; fermer et arrêter sur un thread de contrôle.","x":0,"y":210,"inputs":[{"id":"in","label":"Entrée","type":"exec"}],"link":"doc:sessions#lifetime"}],"links":[{"from":["peer","next"],"to":["session","in"]},{"from":["session","next"],"to":["attach","in"]},{"from":["attach","next"],"to":["start","in"]},{"from":["start","next"],"to":["connected","in"]},{"from":["connected","next"],"to":["closed","in"]}]}
+```

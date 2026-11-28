@@ -21,7 +21,7 @@ for (const [name, expected] of Object.entries(pin.buildDependencies)) {
   if (dependency.version !== expected) throw new Error(`Incorrect generation dependency: ${name}`);
 }
 // The compiler refreshes dist/viewer.css. Run an isolated copy so the input checkout stays intact.
-const staged = resolve(workspace, 'internal/toolchain/cydoc');
+const staged = resolve(workspace, `internal/toolchain/cydoc-${pin.version}-${pin.revision.slice(0, 7)}`);
 await mkdir(staged, { recursive: true });
 for (const name of ['dist', 'tools', 'web', 'src', 'package.json', 'LICENSE']) {
   await cp(resolve(engine, name), resolve(staged, name), { recursive: true });

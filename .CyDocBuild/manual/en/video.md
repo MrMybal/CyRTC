@@ -5,7 +5,10 @@ description: Supply frames, select capture sources and consume borrowed decoded 
 section: Manual
 parent: sessions
 order: 4
-revision: 1
+previous: audio#clock
+next: platforms#capture
+kind: guide
+revision: 2
 ---
 
 ## Configure the pipeline {#configure}

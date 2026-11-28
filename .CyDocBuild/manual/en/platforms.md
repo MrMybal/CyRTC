@@ -5,7 +5,10 @@ description: Prepare native toolchains and manage capture permissions and resour
 section: Manual
 parent: getting-started
 order: 5
-revision: 1
+previous: video#configure
+next: troubleshooting#first-checks
+kind: guide
+revision: 2
 ---
 
 ## Native toolchains {#toolchains}

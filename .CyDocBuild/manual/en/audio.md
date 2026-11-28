@@ -5,7 +5,10 @@ description: Feed host audio, select codecs and tune echo cancellation.
 section: Manual
 parent: sessions
 order: 3
-revision: 1
+previous: sessions#negotiate
+next: video#configure
+kind: guide
+revision: 2
 ---
 
 ## Configure the pipeline {#configure}
@@ -19,6 +22,10 @@ Set `AudioPipelineConfig::useDevices=false` when the host owns audio. With the C
 Run at 48 kHz and call `processAudio(capture, render)` from one audio callback thread, using planar `cydsp::AudioBlock` views. Arbitrary callback frame counts are accepted. The pipeline averages capture channels to mono and adds received mono audio to every host output channel. Clear or populate the host render buffer before calling it: the echo reference includes that actual summed output.
 
 The callback uses preallocated blocks and SPSC queues. It performs no codec/network calls or application callbacks. The worker performs AEC on 480-sample/10 ms blocks and encodes two blocks per mono 20 ms network frame. Do not call `processAudio` concurrently from multiple producers. On overload, capture blocks are dropped; on render starvation, the remote contribution is silent. Inspect `captureBlocksDropped` and `renderUnderruns` in `stats()`.
+
+```diagram
+{"type":"flow","title":"Keep processing off the audio callback","description":"The top row sends microphone blocks to the worker. The bottom row returns decoded remote audio to the host output. SPSC queues separate the callback from codec and network work.","nodes":[{"id":"capture","label":"Host callback: capture + render reference","x":20,"y":20},{"id":"capture-queue","label":"SPSC capture queue","x":340,"y":20},{"id":"send","label":"Worker: AEC + encode + send","x":660,"y":20},{"id":"decode","label":"Worker: receive + decode + mix","x":660,"y":180},{"id":"render-queue","label":"SPSC render queue","x":340,"y":180},{"id":"render","label":"Host callback: add remote audio","x":20,"y":180}],"edges":[{"from":"capture","to":"capture-queue","label":"10 ms"},{"from":"capture-queue","to":"send"},{"from":"decode","to":"render-queue"},{"from":"render-queue","to":"render"}]}
+```
 
 ## Echo cancellation and codecs {#echo}
 

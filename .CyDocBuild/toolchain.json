@@ -1,8 +1,8 @@
 {
   "name": "CyDoc",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "repository": "https://github.com/MrMybal/CyDoc",
-  "revision": "93f64486d61dae27a94ae1e5a05a20f6edd99914",
+  "revision": "9837f815cdaa67e3206f68e15d04f4700f040dbf",
   "license": "MIT",
   "buildDependencies": {
     "marked": "17.0.6",
@@ -10,50 +10,107 @@
     "esbuild": "0.25.12"
   },
   "files": {
+    "assets/favicon.svg": {
+      "sha256": "122d503c67ed1a6bf40419ea5b15369f5052be561aed7f7c5b98cb5fc693927a"
+    },
+    "dist/diagram-tools.d.ts": {
+      "sha256": "f4bf6bf2e5e35caf759a1829cda14d63e9e48b2cd5b63dc09d7488475705a1e7"
+    },
+    "dist/diagram-tools.js": {
+      "sha256": "78fa983a352202ec7656f2f9d4b2a71b0be39d70db8515c367e904da15966748"
+    },
+    "dist/icons.d.ts": {
+      "sha256": "11e4fefd90b53d4e513e71ba99dcc0cef395f4953478bdd9b1d4c7e0eff84517"
+    },
     "dist/icons.js": {
-      "sha256": "9395e2eddd2b57ef6f5152b578680873903bdb554573f975319700d71a020b7c"
+      "sha256": "3872282f207a76c53dbc63878fee08a4fa2e4941cc2eb91760c5ebc077022682"
+    },
+    "dist/index.d.ts": {
+      "sha256": "2e2c759af400630d145bb2e39e48ebeac97bcc30e88ac452a06b7ebf7a7ef0a6"
     },
     "dist/index.js": {
-      "sha256": "da3f372f884a2e9bbbdd851e3c23f689658340c694294fc18f15077faf7c3f0e"
+      "sha256": "b3504386c162053b2129ad6cc5cf8a7068ae4b0b5083406febaf158fe7f38946"
+    },
+    "dist/modules/gallery.d.ts": {
+      "sha256": "1d5b03a646cacf4eac4f66b3071ffa360bd93b58bc28e8955ca2f51641108804"
     },
     "dist/modules/gallery.js": {
       "sha256": "504592178d205d544590f7e50e3c1982aaad56a8d95ee30761f5c2bc5e65e41d"
     },
+    "dist/modules/gif-decode.d.ts": {
+      "sha256": "960c205a6ca8e713ec5a6a7be702ab49d7745510508f470558a00f316cabf43b"
+    },
     "dist/modules/gif-decode.js": {
       "sha256": "8c01c00f5cfeb93a5cfcced0097d28c9221725b1a456916ec8a59a1dc8aa1eb7"
+    },
+    "dist/modules/gif.d.ts": {
+      "sha256": "2e181b4f039a99bbba92a92696848d7f29c15dc318a81ebdfd33c38763b43026"
     },
     "dist/modules/gif.js": {
       "sha256": "d3119f3a2226bf38ba6b773d3e14506e40ccd4cb9e856f1bee181b77e0285ce3"
     },
+    "dist/modules/graph.d.ts": {
+      "sha256": "10e8816462937b8cefb0a89ed90b6c855598aec4bfa7f5da23ecaebd288f2814"
+    },
     "dist/modules/graph.js": {
-      "sha256": "9cdbeaeea2d894af0a88647af99bbd1d475f7c2af8e3afbb7ecc5c0f35ff60be"
+      "sha256": "4794d5785ce84f31f1469fc8349296dcdcbb62399c3adaf90d22950c1eb36afe"
+    },
+    "dist/modules/image.d.ts": {
+      "sha256": "619721da329af64dde85db3abe52337c035e4763abf535e50aae8e6ec4538dc8"
     },
     "dist/modules/image.js": {
       "sha256": "c91498797feab38ec410aee55d1e0b75719c45cb1e6eb85e551022a6a5f8a42a"
     },
+    "dist/modules/mesh-assets.d.ts": {
+      "sha256": "f15982338ad9660e58a9fa4c4fb76d95ccabf689967b726f4014e549e23edb8f"
+    },
     "dist/modules/mesh-assets.js": {
       "sha256": "43305943312e8069587e9ba69f0b0b14e74b19eb26b0b319cdcbeb8df972470f"
+    },
+    "dist/modules/mesh.d.ts": {
+      "sha256": "e2dadff02a1a5a682d0f858e236cb487332a37b22982d89dc13302e50508cfd2"
     },
     "dist/modules/mesh.js": {
       "sha256": "677e695b1124359dff848c16c2a7923f16306e1150138e3ebb238aa031230763"
     },
+    "dist/modules/shared.d.ts": {
+      "sha256": "6058f030642dbdaee13c715cfab7a37942103381e73cc33166f3636b6dd33eb3"
+    },
     "dist/modules/shared.js": {
       "sha256": "c0835a96e154565d181f7db323130ec8df4df82e3e0e7face2f1fdc07908a461"
+    },
+    "dist/modules/video.d.ts": {
+      "sha256": "79afc5dbc961667c77746b2639a570478de290dbac0e446ad5e2e9ac757b0f0d"
     },
     "dist/modules/video.js": {
       "sha256": "f89a47d77609797adc6e3367b2ea76f71b32f5012c8959961a6b24daf96fa357"
     },
+    "dist/navigation.d.ts": {
+      "sha256": "d061daeab5141f9a9024bd7f31dacc56c90d4aacc0c1f044d0884816d84f30b0"
+    },
     "dist/navigation.js": {
       "sha256": "1d131296c2f890b30eed98c83a15f3d26a2b475cb9386c6b9ddf06506192075c"
     },
+    "dist/reader-tools.d.ts": {
+      "sha256": "949d76c4f12f475e0fea094ea29a10164baea7deac1dd4b83f60714d29057a0a"
+    },
     "dist/reader-tools.js": {
-      "sha256": "111a8985f787b0873cc858efdd401e06a84caf4d56338b3b1807a3e568d9c18e"
+      "sha256": "b9d3904bcd1ceb5aa12a6ff2b03c161044991888306fe747847cd66a8238ce58"
+    },
+    "dist/reading-view.d.ts": {
+      "sha256": "916ebe3991f4f6f8c75f704811accab390fb6d0739ca10aed3e88ea8febd4f98"
     },
     "dist/reading-view.js": {
       "sha256": "2b03596dbb57dc26678878a5dfbf0b3cc9105d0a6f9d8339a02fecef857c9427"
     },
+    "dist/search-text.d.ts": {
+      "sha256": "e114b801b86e385e928ee23de750b210712fe142682e9b966eb6109165d53be8"
+    },
+    "dist/search-text.js": {
+      "sha256": "7485587cc882950a08ff4bf1b55f13cd51d408fb3bae661f368cb0f291279a7d"
+    },
     "dist/site/DocData/data.js": {
-      "sha256": "6cec80c19fb34aecad5fc1c01144d35751835cff9734505b02fe0725d7ffbe84"
+      "sha256": "32ddd0c8dc8e798b5bc5a0d6b0be8791c33c3c7bbf85cfd9ce0930ec013a6493"
     },
     "dist/site/DocData/media-gallery.js": {
       "sha256": "1bfb987b48e2336f43360c7ebdd55cef104ee01d7bab8bf5a46ca9dd45f48b81"
@@ -68,7 +125,7 @@
       "sha256": "b6dc764a5834b6af52cc6513587ca6261397e386fb30157de4ee445991f05959"
     },
     "dist/site/DocData/media-graph.js": {
-      "sha256": "b93e46bf90fadf7324113aff272d9cdc16fd5e739a0ad2e9473f07287f43be7a"
+      "sha256": "4c5a944339635c4baac4270870d88dea3e0345fc8df9b60a6fe7c3a4a2a53a7f"
     },
     "dist/site/DocData/media-image.js": {
       "sha256": "8fe9b87530cf5e6ab575f1e58283bfb1d68049a3cb7343e8cd4d7273851b22d4"
@@ -86,13 +143,13 @@
       "sha256": "ec5a72accc7fc76b9e515cab41ef10c0eb5f15a9d6ca7c7b17f13307c5301544"
     },
     "dist/site/DocData/versions/v1/DocData/data.js": {
-      "sha256": "36b9e9e94b3f94d246380bd712fbcc980c53452851413e3d3564582546f73f67"
+      "sha256": "3fba7d45fabdaa5b828ba771a94aeb4a297c02376695301dbc81be47a7e7f92b"
     },
     "dist/site/DocData/versions/v1/DocData/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
     },
     "dist/site/DocData/versions/v1/DocData/viewer.js": {
-      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+      "sha256": "a374217dba99e6e95049d2a8c3cce1c4d19b54deaeb4afb6503e335b135a95c4"
     },
     "dist/site/DocData/versions/v1/Documentation.html": {
       "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
@@ -101,13 +158,13 @@
       "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
     },
     "dist/site/DocData/versions/v2/DocData/data.js": {
-      "sha256": "67d23381577e9e5ff1c54682d8b9bdc1b9f29fbf899b48e1487a630fed14af69"
+      "sha256": "1a6309888afa5a17b7578acbc772befd49d89afa915cd8b8d9cfd77564a60caf"
     },
     "dist/site/DocData/versions/v2/DocData/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
     },
     "dist/site/DocData/versions/v2/DocData/viewer.js": {
-      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+      "sha256": "a374217dba99e6e95049d2a8c3cce1c4d19b54deaeb4afb6503e335b135a95c4"
     },
     "dist/site/DocData/versions/v2/Documentation.html": {
       "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
@@ -116,10 +173,10 @@
       "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
     },
     "dist/site/DocData/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
     },
     "dist/site/DocData/viewer.js": {
-      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+      "sha256": "a374217dba99e6e95049d2a8c3cce1c4d19b54deaeb4afb6503e335b135a95c4"
     },
     "dist/site/Documentation.html": {
       "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
@@ -133,32 +190,44 @@
     "dist/site/versions/v2/index.html": {
       "sha256": "cac3e20099b597b1dbf0405a68a71e23adcfaca82f540cb8d64769f61bfeb879"
     },
+    "dist/themes.d.ts": {
+      "sha256": "39639879babbde38792ba74bc178343331dc239aa735414283b5fc0efff2e454"
+    },
     "dist/themes.js": {
       "sha256": "e8d28cd05fe3b08fbad542f77e818d625e45852171ba87a362e77ea5c97f8f96"
     },
+    "dist/tooltips.d.ts": {
+      "sha256": "3a894f7136ceaa25b84307f5d323677863b9d6caf9afa13ba432b4eacaa17a38"
+    },
     "dist/tooltips.js": {
       "sha256": "8162b5249a4fdf7dd5f731328a732e4adc2441db2a33611a7bee8c17dc4bab71"
+    },
+    "dist/types.d.ts": {
+      "sha256": "2640447b31e1429645425fc35a37d7765e6f983901bbc5bdde3653557a720746"
     },
     "dist/types.js": {
       "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
     },
     "dist/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
+    },
+    "dist/viewer.d.ts": {
+      "sha256": "af10db410e8a10de6021da79997c47e82c9953b0abdc3e588a3bb1f3d13afb13"
     },
     "dist/viewer.js": {
-      "sha256": "f0771885178b5ad7556bb4ca000ede871441af34072fdeb7278f6f77635bda98"
+      "sha256": "2179bd2222b6870c552be0d898dd6bb97f68f1ee4e2489a19aa4a4bb05b6112a"
+    },
+    "dist/website/assets/site.5fabb711b92a.js": {
+      "sha256": "5fabb711b92a79a59d7c062da87d98f206bc26028979db3e01273c376f23c645"
     },
     "dist/website/assets/site.92ec19f3b187.css": {
       "sha256": "92ec19f3b18745b6c684b8c7243f13e75b76b56c353ddc3ad3a11bf4eda5e611"
     },
-    "dist/website/assets/site.d7d0470587fe.js": {
-      "sha256": "d7d0470587fe6f788adac425fcabd9be06804603c028e0c8c42e7f9e94b19230"
-    },
     "dist/website/index.html": {
-      "sha256": "877b75ce6c87d238a4e81c889d58a03d0701181de50d564f90b75e6aac9ad3e7"
+      "sha256": "ecc6fdcf6c042ae1f59b6c86a7077d77c596e2c124ef08f6f267a1f0b45addf4"
     },
     "dist/website/manual/DocData/data.js": {
-      "sha256": "6cec80c19fb34aecad5fc1c01144d35751835cff9734505b02fe0725d7ffbe84"
+      "sha256": "40e7368d4cfb19c9c067c9be73a58a90d60e85f046efa92f300d3c9ece138164"
     },
     "dist/website/manual/DocData/media-gallery.js": {
       "sha256": "1bfb987b48e2336f43360c7ebdd55cef104ee01d7bab8bf5a46ca9dd45f48b81"
@@ -173,7 +242,7 @@
       "sha256": "b6dc764a5834b6af52cc6513587ca6261397e386fb30157de4ee445991f05959"
     },
     "dist/website/manual/DocData/media-graph.js": {
-      "sha256": "b93e46bf90fadf7324113aff272d9cdc16fd5e739a0ad2e9473f07287f43be7a"
+      "sha256": "4c5a944339635c4baac4270870d88dea3e0345fc8df9b60a6fe7c3a4a2a53a7f"
     },
     "dist/website/manual/DocData/media-image.js": {
       "sha256": "8fe9b87530cf5e6ab575f1e58283bfb1d68049a3cb7343e8cd4d7273851b22d4"
@@ -191,13 +260,13 @@
       "sha256": "ec5a72accc7fc76b9e515cab41ef10c0eb5f15a9d6ca7c7b17f13307c5301544"
     },
     "dist/website/manual/DocData/versions/v1/DocData/data.js": {
-      "sha256": "36b9e9e94b3f94d246380bd712fbcc980c53452851413e3d3564582546f73f67"
+      "sha256": "3fba7d45fabdaa5b828ba771a94aeb4a297c02376695301dbc81be47a7e7f92b"
     },
     "dist/website/manual/DocData/versions/v1/DocData/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
     },
     "dist/website/manual/DocData/versions/v1/DocData/viewer.js": {
-      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+      "sha256": "a374217dba99e6e95049d2a8c3cce1c4d19b54deaeb4afb6503e335b135a95c4"
     },
     "dist/website/manual/DocData/versions/v1/Documentation.html": {
       "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
@@ -206,13 +275,13 @@
       "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
     },
     "dist/website/manual/DocData/versions/v2/DocData/data.js": {
-      "sha256": "67d23381577e9e5ff1c54682d8b9bdc1b9f29fbf899b48e1487a630fed14af69"
+      "sha256": "1a6309888afa5a17b7578acbc772befd49d89afa915cd8b8d9cfd77564a60caf"
     },
     "dist/website/manual/DocData/versions/v2/DocData/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
     },
     "dist/website/manual/DocData/versions/v2/DocData/viewer.js": {
-      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+      "sha256": "a374217dba99e6e95049d2a8c3cce1c4d19b54deaeb4afb6503e335b135a95c4"
     },
     "dist/website/manual/DocData/versions/v2/Documentation.html": {
       "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
@@ -221,10 +290,10 @@
       "sha256": "5fbabe9861685127cca966d855a0a342da0fd3c060dd98a8da351ceb10f32e17"
     },
     "dist/website/manual/DocData/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
     },
     "dist/website/manual/DocData/viewer.js": {
-      "sha256": "001d831ee6dcfa71751fb3e22ce5b88982fe92f76a6f74a249e272a3ac79128b"
+      "sha256": "a374217dba99e6e95049d2a8c3cce1c4d19b54deaeb4afb6503e335b135a95c4"
     },
     "dist/website/manual/Documentation.html": {
       "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
@@ -242,10 +311,73 @@
       "sha256": "60aaa0ed2087332acbaee219c088240f5ddda7e7fe393ad5c162b8c617e62bf0"
     },
     "package-lock.json": {
-      "sha256": "dbebde83bdb52207b6460988410a57ac6e2ae48061604575aac8788ba6658e68"
+      "sha256": "a61ca6af42394de3ee5445bc15f1693e68ba18ea8664f955cafda507873d220f"
+    },
+    "package.json": {
+      "sha256": "f69c508e8e8e3cedac15b983a5326286ba891968e3356dbdd7768c1a1df35f13"
+    },
+    "src/diagram-tools.ts": {
+      "sha256": "96f19a0cf2fed1813a8a879dc70aea7d6fbfcbb8a8795e8e192722f3af35b503"
+    },
+    "src/icons.ts": {
+      "sha256": "043e182ef817b0f89b2966bc37187f50f2ea1f09a32acbcfb9b3c514eead08f3"
+    },
+    "src/index.ts": {
+      "sha256": "f8467c840129cf7c6bafbbdbf123f64a1eceb537a9612fa657e47930c31778f3"
+    },
+    "src/modules/gallery.ts": {
+      "sha256": "24611b6807a96ccf893b05950c5d84b485cd79d92b59781a9c54a36aefd22b9e"
+    },
+    "src/modules/gif-decode.ts": {
+      "sha256": "403d88b86351674f2891ff4d198793ced19aeed4cd8e1eaedd74e90528c9fe13"
+    },
+    "src/modules/gif.ts": {
+      "sha256": "28198a35d89e0464c961b461a541f0b9ab134dc871ea79ac1467814b012ff01f"
+    },
+    "src/modules/graph.ts": {
+      "sha256": "c62782ee2bea2a4ce1e448c04851b8dfe36f7139ea644a07ce0b38c30fad0df7"
+    },
+    "src/modules/image.ts": {
+      "sha256": "47c0222cb5b6bb84c289273972f8365a98a366952942418b599a3f571fa91931"
+    },
+    "src/modules/mesh-assets.ts": {
+      "sha256": "ccf996c21bd12f9f31581cbc53fe72612aaa26bfec3162c781d4571c008671ce"
+    },
+    "src/modules/mesh.ts": {
+      "sha256": "11b3651594fdaa8e147f48461d30a2cfe295b12c2465ceb5ee352ac1a63839c1"
+    },
+    "src/modules/shared.ts": {
+      "sha256": "9594d9f621934a9f66741cc260d99b920f4463f02a9aaae011128afa220d1b8a"
+    },
+    "src/modules/video.ts": {
+      "sha256": "27a469d5bd1f37241055d54532ccca9204f2d8045640907efa238d471d994c14"
+    },
+    "src/navigation.ts": {
+      "sha256": "65901a1860f5747d2643c22643e7d5fb793216df5f1331874ab0f50e2cd50560"
+    },
+    "src/reader-tools.ts": {
+      "sha256": "f943fd33540258586f083bdc397744b4ae1e87d80ad686f0b64d363d11c92d8a"
+    },
+    "src/reading-view.ts": {
+      "sha256": "aa9d2af612d84cca6d751c5a4ea368d05c8441c4ef8f40bc1dec14da59d5be10"
+    },
+    "src/search-text.ts": {
+      "sha256": "fd033ca87f09698fbcdc849704ffb8495fb98972ee20bc540b09ff292fac14a9"
+    },
+    "src/themes.ts": {
+      "sha256": "2f9a7ec52042702eff7e8f6fffbcd0f0ff48b8f586a33dd819771036f6903bcc"
+    },
+    "src/tooltips.ts": {
+      "sha256": "4271b06d8375a6b86215f06274a2b40aa7d4552d61cc4bd00fdba454ec7ea20f"
+    },
+    "src/types.ts": {
+      "sha256": "59f0984d80c2893daf7e7998b3e5980a943f997c045c1e5d0020acb5dcefa573"
     },
     "src/viewer.css": {
-      "sha256": "0cd7fdce319cf0d1c2728ffeb53e45ffe7d14a5e86746d574649b6a5deb33575"
+      "sha256": "63cd6f0d036521886a9f3ba5475bee9de6a8c686a55c1fb5a0df7f818b55dbdf"
+    },
+    "src/viewer.ts": {
+      "sha256": "b0ca06568b6d21679cbacd09bc686698c4f32d164778e3c0345af3755b0ee063"
     },
     "tools/api-import.mjs": {
       "sha256": "4ad993421850aed6efa6d34a3f790a8717ee1a704d789b6533d8d3b6407f118b"
@@ -254,25 +386,25 @@
       "sha256": "cc05f484205b5d92d8a4b01a65206a9c5b47f7efd3719e4a7476a034f26038e3"
     },
     "tools/build.mjs": {
-      "sha256": "53efe7839ed3c444e15bf3d96a620749eeb6b65dd2e38ed035b94f4ccbfe8326"
+      "sha256": "841ebe5cb838791b97f3a33528eeaa1f851028d9e62304841f4c7dfc179eeb40"
     },
     "tools/cli.mjs": {
       "sha256": "6db166a35bb1558eaf7207e536bb173d59ec3eb2f48b162b83fbc93f37213146"
     },
     "tools/compiler.mjs": {
-      "sha256": "f40e320cbb977dca5bebe0cc67d45ba5bcfd961f519ae6323e7a25dc6786a051"
+      "sha256": "6f76bd6b2f41cfb72c89d8e0d63a6f5c0316a20991ef440c7bed20ac75d83b49"
     },
     "tools/content.mjs": {
-      "sha256": "f0adafc53fd7b0d5d4939b7048db709a0a78776ec2ed6d617601cfab024e3fc0"
+      "sha256": "b9e24f8f343a730194aec79fe5f74182e0cebe265f8f5ace974fabba6b6c7826"
     },
     "tools/create-demo-meshes.mjs": {
       "sha256": "08d2375ed7483eb56e5ecdba14f98f68e47ba40dd4c62ffaf0723b660dbad104"
     },
     "tools/dev.mjs": {
-      "sha256": "97cfde511d6150e63533ad60993e2eee13ab3997aba38dee8543f8f22c15358a"
+      "sha256": "2efa8dbac09c52f23fc21cc480dc591ab00c38951ee414efdd045cf576dd6e49"
     },
     "tools/diagrams.mjs": {
-      "sha256": "8e7c95367fd5a6bf60f86ed7d1a66460601cf91feb7955d58be0218da7000aac"
+      "sha256": "176fe7f253aff7706dd1cec387f0bb750e6d24d4fadf83638e8e808b66d2621f"
     },
     "tools/doc-ai.mjs": {
       "sha256": "037fa9ad3993ca4c1b562783b3aa354ea3722293181d11f61afe313098dfa201"
@@ -302,13 +434,10 @@
       "sha256": "c9745da20533731039bad28a1a43f28326a1e3b73a7c4c6bb562c47c33299dbc"
     },
     "web/overview.mjs": {
-      "sha256": "969b4dd64b6c840c6d25929dff84baf18a7a8959c8179020ed81132a4588acd9"
+      "sha256": "88fc4728f2911c80bbab7225b7fc8b486053c6b3dc0f183b734f9e75123e00d0"
     },
     "web/reader.html": {
       "sha256": "419215d2ac874bbcb67c98a1d366853e3a791d8f37b22d6d36c2c98f48ff4c1d"
-    },
-    "assets/favicon.svg": {
-      "sha256": "122d503c67ed1a6bf40419ea5b15369f5052be561aed7f7c5b98cb5fc693927a"
     }
   }
 }

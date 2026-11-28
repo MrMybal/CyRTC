@@ -5,7 +5,10 @@ description: Select dependencies, compile the library and link a CMake consumer.
 section: Manual
 parent: overview
 order: 1
-revision: 1
+previous: overview#integration
+next: quickstart#goal
+kind: guide
+revision: 2
 ---
 
 ## Requirements {#requirements}

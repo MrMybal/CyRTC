@@ -68,6 +68,8 @@ This portable build disables external codecs, devices and native capture. Use `c
 
 See the [build guide](Documentation/Documentation.html#/en/getting-started), [platform setup](Documentation/Documentation.html#/en/platforms) and [call integration](Documentation/Documentation.html#/en/sessions). After downloading the repository, open `Documentation/Documentation.html` directly for the complete offline manual. GitHub displays HTML source rather than running the reader.
 
+For a first working call, follow the [synthetic audio tutorial](Documentation/Documentation.html#/en/quickstart/goal), then use the audio/video integration guides. The [troubleshooting guide](Documentation/Documentation.html#/en/troubleshooting/first-checks) pairs each symptom with checks, a remedy and an expected result. The manual includes guided reading paths, section search, architecture diagrams and an explorable call lifecycle graph.
+
 ---
 
 ## License
@@ -84,13 +86,15 @@ CyRTC's original code uses the [MIT license](LICENSE). Dependencies retain their
 | [libyuv](https://chromium.googlesource.com/libyuv/libyuv/) | [BSD-3-Clause](third_party/licenses/libyuv.txt) | Optional conversion/scaling; patent grant included |
 | [OpenH264](https://github.com/cisco/openh264) | [BSD-2-Clause](third_party/licenses/openh264.txt) | Optional video codec; copyright terms and H.264 patent coverage are separate |
 | [PipeWire](https://pipewire.org/) | [MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/LICENSE) | Optional Linux capture; retain the installed package notices |
-| [CyDoc](https://github.com/MrMybal/CyDoc) | [MIT](Documentation/DocData/CyDoc.LICENSE.txt) | Offline documentation reader; bundled notices in `Documentation/DocData/` |
+| [CyDoc 0.2.0](https://github.com/MrMybal/CyDoc) | [MIT](Documentation/DocData/CyDoc.LICENSE.txt) | Offline documentation reader, including the graph module; bundled notices in `Documentation/DocData/` |
 
 See [dependency provenance and full notices](third_party/README.md). OS SDKs are external platform requirements. This table indexes licenses without replacing distribution notices.
 
 ## References and links
 
 - [Offline manual](Documentation/Documentation.html#/en/overview)
+- [First audio call](Documentation/Documentation.html#/en/quickstart/goal)
+- [Troubleshooting](Documentation/Documentation.html#/en/troubleshooting/first-checks)
 - [Version notes](VERSION.md)
 - [Headless audio example](examples/loopback_audio.cpp)
 - [Issues](https://github.com/MrMybal/CyRTC/issues)

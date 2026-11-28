@@ -1,5 +1,7 @@
 # Building CyRTC 0.1
 
+Start with [build and integrate](../Documentation/Documentation.html#/en/getting-started/requirements) and the [first audio call tutorial](../Documentation/Documentation.html#/en/quickstart/goal). For a failed configuration or link, see [troubleshooting](../Documentation/Documentation.html#/en/troubleshooting/build-link). This page retains detailed build options.
+
 Use CMake 3.24+ and C++20. Core depends only on the CyTransport 0.1 contract. Audio uses CyDSP; the optional device bridge uses CyAudioCore 0.2 Core/Devices. The other CyAudioCore modules are disabled when CyRTC adds that checkout.
 
 ## Dependency resolution
